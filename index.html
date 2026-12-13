@@ -133,7 +133,7 @@ html, body { margin: 0; height: 100%; background: #0A1422; overflow: hidden; }
   html, body { overflow: visible; background: none; height: auto; }
   .ui, .notes, .help { display: none !important; }
   .stage { position: static; transform: none !important; width: auto; height: auto; }
-  .stage > section { position: relative; display: flex !important; page-break-after: always; break-after: page; }
+  .stage > section, .stage > section:not(.active) { position: relative; display: flex !important; page-break-after: always; break-after: page; }
   .stage > section * { animation: none !important; }
   @page { size: 1920px 1080px; margin: 0; }
 }

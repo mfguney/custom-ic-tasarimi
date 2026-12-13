@@ -4,6 +4,7 @@ Sıfırdan başlayan birinin açık kaynak araçlarla kendi entegre devresini (I
 
 - **Sunum:** https://mfguney.github.io/custom-ic-tasarimi/
 - **Döküman:** [dokuman.md](dokuman.md)
+- **PDF:** [sunum.pdf](sunum.pdf)
 
 ## Sunumu kullanma
 
@@ -22,6 +23,7 @@ Dokunmatik ekranda sağa/sola kaydırarak, farede ekranın sağ/sol yarısına t
 | Dosya | İçerik |
 | --- | --- |
 | `index.html` | Tek dosyalık sunum (24 slayt); GitHub Pages bunu yayınlar |
+| `sunum.pdf` | Sunumun PDF hali |
 | `dokuman.md` | 19 bölümlük ayrıntılı döküman ve kaynak listesi |
 | `images/` | Dökümandaki diyagramlar |
 
